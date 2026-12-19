@@ -18,7 +18,16 @@ const CONSTANTS = require("./constants");
 const app = express();
 
 // Middleware
-app.use(cors());
+// app.use(cors());
+const { ENV } = require("./config/env");
+
+app.use(
+  cors({
+    origin: ENV.FRONTEND_URL,
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
+    credentials: true,
+  }),
+);
 app.use(express.json());
 
 // Root route
