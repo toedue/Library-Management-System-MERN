@@ -2,19 +2,23 @@
 
 A full-stack Library Management System built with the MERN stack (MongoDB, Express, React, Node.js). This project provides a robust solution for managing library books, borrowing processes, and user administration.
 
-##  Live Demo
+## Live Demo
+
 [https://library-management-system-mern-libr.vercel.app/](https://library-management-system-mern-libr.vercel.app/)
 
-##  Admin Credentials
+## Admin Credentials
+
 Use the following credentials to test the admin dashboard features:
+
 - **Email:** `admin@gmail.com`
 - **Password:** `123456`
 
-*(Note: Ensure a user with these credentials is created via the signup page and has the `admin` or `super_admin` role assigned in the MongoDB Atlas database.)*
+_(Note: Ensure a user with these credentials is created via the signup page and has the `admin` or `super_admin` role assigned in the MongoDB Atlas database.)_
 
 ---
 
-##  Technologies Used
+## Technologies Used
+
 - **Frontend:** React, Vite, Tailwind CSS, shadcn/ui
 - **Backend:** Node.js, Express
 - **Database:** MongoDB, Mongoose
@@ -25,7 +29,8 @@ Use the following credentials to test the admin dashboard features:
 
 ---
 
-##  Features
+## Features
+
 - **Admin Dashboard:** Manage books, users, borrowing requests, and payment fines.
 - **Student Dashboard:** Browse books, request borrowings, and track borrowing history.
 - **Real-time Notifications:** Instant alerts for request updates.

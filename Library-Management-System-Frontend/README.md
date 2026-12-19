@@ -1,12 +1,22 @@
-# React + Vite
+# Library Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack Library Management System built with the MERN stack (MongoDB, Express, React, Node.js).
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+[https://library-management-system-mern-libr.vercel.app/](https://library-management-system-mern-libr.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔑 Admin Credentials
+Use the following credentials to test the admin dashboard features:
+- **Email:** `admin@gmail.com`
+- **Password:** `123456`
 
-## Expanding the ESLint configuration
+*(Note: If you have already initialized your database, ensure a user with these credentials exists and has the `admin` or `super_admin` role assigned in MongoDB Atlas.)*
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🏗️ Technologies Used
+- **Frontend:** React, Vite, Tailwind CSS, shadcn/ui
+- **Backend:** Node.js, Express
+- **Database:** MongoDB, Mongoose
+- **Cloudinary:** Image storage
+- **Authentication:** JWT
